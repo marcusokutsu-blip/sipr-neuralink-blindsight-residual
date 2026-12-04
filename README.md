@@ -2,11 +2,11 @@
 
 Scale-Invariant Phase Rebound (SIPR / Quadratic Relativity) constitutive residual layer for Neuralink Blindsight-class vision restoration implants.
 
-Software-only residual controller on the camera → wireless → visual-cortex stimulation path. Raises reconstructible visual fraction while remaining inside charge-density and thermal walls. Distinct from Telepathy read-mode residual matching.
+This is a software-only residual controller on the camera → wireless → visual-cortex stimulation path. It raises the reconstructible visual fraction while remaining inside charge-density and thermal walls. It is distinct from Telepathy read-mode residual matching. Hardware is unchanged. No fifth face.
 
 ## Status
 
-Locked constitutive working notes (3 December 2026). Hardware unchanged. Clay / prize claims remain for peer review. No fifth face.
+Locked constitutive working notes (3 December 2026). Clay / prize claims remain for peer review.
 
 ## Notes
 
@@ -22,4 +22,4 @@ Locked constitutive working notes (3 December 2026). Hardware unchanged. Clay / 
 
 Given first. Constitutive second. Open named. Analogies are not Karp reductions. No fifth face.
 
-Author: Marcus Scott Okutsu · Independent researcher · Clovis, California
+Author: Marcus Scott Okutsu · Independent researcher · Fresno, California

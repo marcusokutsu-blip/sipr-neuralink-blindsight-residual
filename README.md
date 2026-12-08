@@ -18,6 +18,14 @@ Locked constitutive working notes (3 December 2026). Clay / prize claims remain 
 - [SIPR_Neuralink_Blindsight_safety_ceiling_outline.md](SIPR_Neuralink_Blindsight_safety_ceiling_outline.md)
 - [SIPR_Neuralink_Blindsight_Technical_Summary.md](SIPR_Neuralink_Blindsight_Technical_Summary.md)
 
+## Sequence residual domain (added 2026-12-07)
+
+Broader constitutive residual domain for DNA/RNA sequence residual under the same four Klein maps. Complementarity is dual inverse. Useful as a software-only sequence residual layer for future Neuralink platforms. Constitutive only; no fifth face; host chemistry given.
+
+- [SIPR_DNA_Sequence_Residual.md](SIPR_DNA_Sequence_Residual.md) — domain template, controller, error recovery, language fusion
+- [SIPR_DNA_Sequence_Residual_cable.tex](SIPR_DNA_Sequence_Residual_cable.tex) — dense residual-call cable
+- [SIPR_DNA_Sequence_Residual_side_test.md](SIPR_DNA_Sequence_Residual_side_test.md) — explicit pairing recovery and mismatch booking arithmetic
+
 ## House rules
 
 Given first. Constitutive second. Open named. Analogies are not Karp reductions. No fifth face.

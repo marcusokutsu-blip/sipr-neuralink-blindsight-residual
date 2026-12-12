@@ -18,6 +18,21 @@ Locked constitutive working notes (3 December 2026). Clay / prize claims remain 
 - [SIPR_Neuralink_Blindsight_safety_ceiling_outline.md](SIPR_Neuralink_Blindsight_safety_ceiling_outline.md)
 - [SIPR_Neuralink_Blindsight_Technical_Summary.md](SIPR_Neuralink_Blindsight_Technical_Summary.md)
 
+## Flatten and restore
+
+Same Telepathy skeleton as the 1 November 2026 Zenodo report, steps 3.2 and 3.6. Starlink carries the same residual on a link buffer.
+
+- Map C is residual-after-prediction against the shared order-2 bond. The bond is not sent.
+- The residual is kept only when the pack is strictly smaller. Restore is the dual inverse, exact or it returns 0.
+- A missing bond sends the row whole. The receiver does not invent the partner.
+- Flatten-and-amplify is a separate call. Scale is `(1 − G)`. It does not run if the charge wall would be crossed. It is not the compressor.
+
+```sh
+make test
+```
+
+A smooth phosphene row shrinks. Noise does not. That does not raise the reconstructible-fraction figures in the Telepathy stress test. Those stay a sandbox claim until a host measures them.
+
 ## Sequence residual domain (added 2026-12-07)
 
 Broader constitutive residual domain for DNA/RNA sequence residual under the same four Klein maps. Complementarity is dual inverse. Useful as a software-only sequence residual layer for future Neuralink platforms. Constitutive only; no fifth face; host chemistry given.
